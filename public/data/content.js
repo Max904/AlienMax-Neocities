@@ -46,6 +46,25 @@ window.SITE = {
   },
   "posts": [
     {
+      "id": "pmx8xjq1u",
+      "title": "Ditto",
+      "date": "2026-12-04",
+      "mood": "Pensativo",
+      "tags": [
+        "Reflexiones"
+      ],
+      "image": "assets/ditto.gif",
+      "likes": 0,
+      "body": "Ditto siempre ha sido mi Pokémon favorito, no solo por su color o movimientos.\n\nSi no porque siempre he conectado con este de una forma muy personal, años anteriores siempre me consideraba yo un \"Ditto\". Cambiaba mi forma de actuar, de pensar, de mostrarme al de la persona que conversaba, me transformaba en la persona que tenía en frente para encajar, perdiendo mi individual a cambió de no resaltar.\n\nPero ahora ditto es una parte de mí, siempre trato de entender a la gente transformándome en ellos con que sea un rato, ya no es perder mi individualidad, es una parte de mí y como tiendo a analizar las personas y a uno mismo.\n\nGracias por estar ahí siempre conmigo Ditto.",
+      "comments": [],
+      "body_en": "Ditto has always been my favorite Pokémon, not just because of its color or moves.\n\nIt's because I've always connected with it in a very personal way. In past years, I always considered myself a \"Ditto.\" I would change how I acted, how I thought, and how I presented myself to whoever I was talking to. I transformed into the person in front of me in order to fit in, losing my individuality in exchange for not standing out.\n\nBut now Ditto is a part of me. I always try to understand people by transforming into them, even if just for a while. It's no longer about losing my individuality; it's a part of me, and of how I tend to analyze other people and myself.\n\nThank you for always being there with me, Ditto.",
+      "title_en": "Ditto",
+      "mood_en": "Pensive",
+      "tags_en": [
+        "Thoughts"
+      ]
+    },
+    {
       "id": "pmwurcru4",
       "title": "Últimas semanas académicas",
       "date": "2026-11-24",
@@ -85,6 +104,13 @@ window.SITE = {
     }
   ],
   "music": [
+    {
+      "title": "Givin' It All",
+      "artist": "Player",
+      "note": "",
+      "url": "https://youtu.be/jXrDu_ul6mA",
+      "cover": "assets/uploads/mx8xubbx-1000131510.jpg"
+    },
     {
       "title": "Ostravi Trag",
       "artist": "September",
