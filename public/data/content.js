@@ -10,8 +10,8 @@ window.SITE = {
   },
   "profile": {
     "name": "AlienMax",
-    "status": "Relajado",
-    "status_en": "Relaxed",
+    "status": "Pensativo",
+    "status_en": "Pensive",
     "planet": "Tierra (por ahora)",
     "planet_en": "Earth (for now)",
     "color": "Morado",
